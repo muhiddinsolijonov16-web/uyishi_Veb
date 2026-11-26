@@ -1,0 +1,438 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+button{
+    border: none;
+}
+body{
+    background-color: #0A0A0B;
+}
+.icon{
+    display: flex;
+    gap: 590px;
+
+}
+.link{
+    color: white;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 140%;
+}
+.links{
+    margin-right: 150px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    display: flex;
+    gap: 30px;
+}
+.logo{
+    width: 71px;
+    height: 22px;
+    margin-left: 150px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+.icon-bottom{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #0A0A0B;
+    color: white;
+    background-image: url("../images/shape\ big.png"),
+                      url("../images/shape\ small.png");
+    background-repeat: no-repeat,
+                       no-repeat;
+    background-position:
+    left top,
+    right bottom;
+
+    background-size:
+        450px 450px,
+        450px 450px;
+}
+
+.mini{
+    display: flex;
+    gap: 8px;
+}
+.car_photo{
+    height: 222px;
+    width: 380px;
+    margin: 50px;
+}
+.first-h1{
+    margin: 30px;
+    margin-top: 80px;
+}
+.first-h2{
+    margin: 20px;
+}
+.charakteristic{
+    display: flex;
+    gap: 70px;
+}
+.char-1{
+    height: 24px;
+    width: 24px;
+}
+.ikkinchi-h2-1{
+    width: 37px;
+    height: 34px;
+}
+.ikkinchi-h2-2{
+    width: 43px;
+    height: 34px;
+}
+.ikkinchi-h2-3{
+    width: 53px;
+    height: 34px;
+}
+.birinchi-1-1{
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 140%;
+}
+.block{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.btn{
+    width: 90px;
+    height: 90px;
+    margin: 30px;
+}
+.section-1{
+    height: 636px;
+    width: 100%;
+    display: flex;
+    color: white;
+    gap: 80px;
+}
+.sec-div-1{
+    width: 480px;
+    height: 372px;
+    margin-left: 360px;
+}
+.sec-div-2{
+    width: 401px;
+    height: 278px;
+}
+.sec-div-h2{
+    font-size: 24px;
+    height: 68px;
+    width: 209px;
+    margin-top: 40px;
+}
+.sec-div-p{
+    font-size: 16px;
+    height: 88px;
+    width: 401px;
+    margin-top: 40px;
+}
+.sec-btn{
+    width: 149px;
+    height: 50px;
+    font-size: medium;
+    background-color: blue;
+    color: white;
+    border-radius: 7px;
+    margin-top: 45px;
+}
+.sec-2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+
+}
+.cards{
+    display: flex;
+    color: white;
+    gap: 70px;
+    margin-bottom: 50px;
+}
+.card{
+    width: 258px;
+    height: 328px;
+    background-image: url("../images/shape\ big.png");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+}
+.card-mini{
+    display: flex;
+    margin-top: 40px;
+    margin-bottom: 10px;
+
+}
+.card-mini-min{
+    display: flex;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 140%;
+    margin-left: 20px;
+    gap: 5px;
+}
+.card-photo{
+    width: 180px;
+    height: 80px;
+    margin-left: 55px;
+}
+.card-h2{
+    margin-left: 20px;
+    margin-top: 15px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 140%;
+}
+.card-p{
+    margin-left: 20px;
+    margin-top: 7px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+}
+.price{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.card-btn{
+    width: 56px;
+    height: 48px;
+    background-color: blue;
+    border-radius: 20px 0px 20px 0px;
+    margin-left: 200px;
+}
+.card-img{
+    width: 24px;
+    height: 24px;
+}
+.sec-2-h2{
+    width: 278px;
+    height: 68px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 140%;
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+}
+.sec-3{
+    width: 1280px;
+    height: 713px;
+    background-image: url("../images_2/Map.png");
+    background-repeat: no-repeat;
+    background-position: center right;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.sec-3-h2{
+    width: 278px;
+    height: 68px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 140%;
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+    position: relative;
+    left: 180px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.sec-4-h2{
+    width: 278px;
+    height: 68px;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 140%;
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+    position: relative;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.sec-3-img{
+    position: relative;
+    left: 180px;
+    top: 50px;
+}
+.sec-4{
+    height: 1046px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.logos-img{
+    width: 52px;
+    height: 52px;
+}
+.logos{
+    display: flex;
+    gap: 30px;
+}
+.cards-2{
+    display: flex;
+    color: white;
+    gap: 100px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+    margin-left: 350px;
+    margin-right: 150px;
+    margin-top: 100px;
+}
+.card-2{
+    width: 258px;
+    height: 328px;
+    background-image: url("../images_2/shape.svg");
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+}
+.card-photo2{
+    width: 180px;
+    height: 80px;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+.sec-5{
+    height: 395px;
+    display: flex;
+    margin-top: 240px;
+    gap: 50px;
+    background-image: url("../images_2/Offer.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+.sec-5-photo{
+    width: 450px;
+    height: 201px;
+}
+.sec-5-h3{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 140%;
+    color: white;
+    width: 312px;
+    height: 68px;
+
+
+}
+.sec-5-p{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    color: white;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.sec-5-btn{
+    color: white;
+    height: 50px;
+    width: 174px;
+    background-color: blue;
+    border-radius: 4px;
+}
+.sec-5-texts{
+    width: 375px;
+    height: 264px;
+    margin-left: 300px;
+}
+.sec-6{
+    height: 204px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin-left: 530px;
+    margin-right: 0 auto;
+}
+.img-log{
+    width: 50px;
+    height: 50px;
+}
+.sec-7{
+    height: 395px;
+    display: flex;
+    gap: 190px;
+    color: white;
+}
+.logo-2{
+    width: 110px;
+    height: 34px;
+    margin-bottom: 30px;
+}
+.sec-7-div1-p{
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 140%;
+    width: 198px;
+    height: 54px;
+    color: #BABEC4;
+}
+.sec-7-div1{
+    margin-left: 300px;
+}
+.sec-7div2-h3{
+    font-weight: 200;
+    font-size: 16px;
+    line-height: 140%;
+    color: #BABEC4;
+}
+.sec-7-div2{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.sec-7-div2-h2{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+}
+.soc{
+    width: 24px;
+    height: 24px;
+}
+.social{
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+}
+
+
+@media(max-width: 500px){
+    .section-1{
+        flex-direction: column;
+    }
+    .cards-2{
+        flex-wrap: wrap;
+    }
+  
+    .sec-5{
+        flex-direction: column;
+    }
+    .sec-7{
+        flex-direction: column;
+    }
+     .sec-4{
+        height: 2500px;
+    }
+}
